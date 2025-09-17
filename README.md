@@ -40,7 +40,7 @@
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/road-to-glory.git
+   git clone https://github.com/MazenFawzy865/road-to-glory.git
    ```
 
 2. Open the project in your preferred Java IDE (e.g., IntelliJ, Eclipse).
